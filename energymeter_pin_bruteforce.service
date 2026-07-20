@@ -1,0 +1,14 @@
+[Unit]
+Description=Energy meter PIN brute-force
+After=multi-user.target
+
+[Service]
+# Adjust User, WorkingDirectory and the script path to match your install.
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/energymeter_pin_bruteforce
+ExecStart=/usr/bin/python3 /home/pi/energymeter_pin_bruteforce/bruteforce.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
