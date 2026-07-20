@@ -1,3 +1,11 @@
+# Local development scratch area
+/work
+
+# Runtime output: captured photos and resume state
+/output/
+photos-*/
+last_pin.txt
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

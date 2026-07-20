@@ -1,0 +1,18 @@
+# Install the hooks with:  pre-commit install
+# Run against all files:    pre-commit run --all-files
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.15.22
+    hooks:
+      - id: ruff          # lint (auto-fixes what it can)
+        args: [--fix]
+      - id: ruff-format   # formatter
+
+  - repo: local
+    hooks:
+      - id: unit-tests
+        name: unit tests
+        entry: python3 -m unittest
+        language: system
+        pass_filenames: false
+        always_run: true
